@@ -4,9 +4,9 @@
 - [x] Check local catalog and prior project history for overlap.
 - [x] Research closest public implementations and rejected alternatives.
 - [x] Accept v0.1 specification and architecture decision.
-- [ ] Initialize Git and commit documentation.
-- [ ] Capture failing core tests.
-- [ ] Implement and pass core tests.
+- [x] Initialize Git and commit documentation.
+- [x] Capture failing core tests.
+- [x] Implement and pass core tests.
 - [ ] Capture failing runner and CLI tests.
 - [ ] Implement and pass runner and CLI tests.
 - [ ] Complete example and user documentation.
