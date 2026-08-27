@@ -9,9 +9,9 @@
 - [x] Implement and pass core tests.
 - [x] Capture failing runner and CLI tests.
 - [x] Implement and pass runner and CLI tests.
-- [ ] Complete example and user documentation.
-- [ ] Pass the full local release gate.
-- [ ] Complete final code/security/scope review.
+- [x] Complete example and user documentation.
+- [x] Pass the full local release gate.
+- [x] Complete final code/security/scope review.
 - [ ] Create and verify public GitHub repository.
 - [ ] Verify remote CI, tag, Release, assets, contributors, and clean install.
 - [ ] Send Gmail notification after verification.

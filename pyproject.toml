@@ -6,6 +6,7 @@ build-backend = "hatchling.build"
 name = "envcut"
 version = "0.1.0"
 description = "Find the environment variables that actually cause a command to fail."
+readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "KanadeK" }]
@@ -24,6 +25,12 @@ classifiers = [
   "Topic :: Software Development :: Debuggers",
 ]
 dependencies = []
+
+[project.urls]
+Changelog = "https://github.com/KanadeK/envcut/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/KanadeK/envcut#readme"
+Issues = "https://github.com/KanadeK/envcut/issues"
+Repository = "https://github.com/KanadeK/envcut"
 
 [project.scripts]
 envcut = "envcut.cli:main"
@@ -63,4 +70,3 @@ select = ["B", "E", "F", "I", "UP"]
 python_version = "3.11"
 strict = true
 files = ["src", "tests"]
-

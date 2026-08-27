@@ -1,6 +1,7 @@
 .codex-apply-patch.exe
 .coverage
 .mypy_cache/
+.envcut-gate-*/
 .pytest_cache/
 .ruff_cache/
 .uv-cache/
