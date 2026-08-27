@@ -7,8 +7,8 @@
 - [x] Initialize Git and commit documentation.
 - [x] Capture failing core tests.
 - [x] Implement and pass core tests.
-- [ ] Capture failing runner and CLI tests.
-- [ ] Implement and pass runner and CLI tests.
+- [x] Capture failing runner and CLI tests.
+- [x] Implement and pass runner and CLI tests.
 - [ ] Complete example and user documentation.
 - [ ] Pass the full local release gate.
 - [ ] Complete final code/security/scope review.

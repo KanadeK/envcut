@@ -120,6 +120,10 @@ Report schema `envcut.report.v1`:
 }
 ```
 
+When the complete candidate set does not reproduce the oracle, `status` is
+`not-reproduced` and both `minimal_keys` and `removed_keys` are `null`.
+`argument_count` excludes the executable itself.
+
 ## Threat model
 
 Envcut is not a sandbox. The target runs repeatedly with the caller's identity, permissions, working directory, and unrelated inherited environment. Users must choose a command that is safe to replay and should prefer a disposable fixture or dry-run mode.
