@@ -12,6 +12,6 @@
 - [x] Complete example and user documentation.
 - [x] Pass the full local release gate.
 - [x] Complete final code/security/scope review.
-- [ ] Create and verify public GitHub repository.
-- [ ] Verify remote CI, tag, Release, assets, contributors, and clean install.
-- [ ] Send Gmail notification after verification.
+- [x] Create and verify public GitHub repository.
+- [x] Verify remote CI, tag, Release, assets, contributors, and clean install.
+- [x] Send Gmail notification after verification.
