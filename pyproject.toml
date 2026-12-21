@@ -8,13 +8,12 @@ version = "0.1.0"
 description = "Find the environment variables that actually cause a command to fail."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = { file = "LICENSE" }
 authors = [{ name = "KanadeK" }]
 keywords = ["cli", "debugging", "environment-variables", "delta-debugging", "ci"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: Microsoft :: Windows",
   "Operating System :: POSIX",
   "Programming Language :: Python :: 3",

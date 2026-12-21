@@ -3,7 +3,7 @@
 [![CI](https://github.com/KanadeK/envcut/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/envcut/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/envcut)](https://github.com/KanadeK/envcut/releases/latest)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Find the environment variables that actually cause a command to fail.**
 
@@ -139,4 +139,4 @@ the [security policy](SECURITY.md).
 
 ## License
 
-MIT
+MITNC-1.0
